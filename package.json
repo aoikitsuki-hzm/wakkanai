@@ -8,7 +8,9 @@
     "start": "next start"
   },
   "dependencies": {
+    "@types/p5": "^1.7.7",
     "next": "16.2.7",
+    "p5": "^2.3.0",
     "react": "19.2.4",
     "react-dom": "19.2.4"
   },
